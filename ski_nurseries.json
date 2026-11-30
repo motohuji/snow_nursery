@@ -28,6 +28,20 @@
     "nursery_info": "■ニセコキッズクラブ（Hanazonoデイケア）\nニセコ花園308にあるインターナショナル託児所・デイケア。\n【営業時間】9:00〜16:30（要事前予約）\n【対象年齢】1歳〜4歳（英語・日本語対応、ランチ・おやつ付き）\nゲレンデ直結のHANAZONO 308施設内でお子様を預けてスキーや観光を楽しめます。"
   },
   {
+    "id": "r0331",
+    "name": "ルスツリゾート",
+    "prefecture": "北海道",
+    "address": "北海道虻田郡留寿都村字泉川13",
+    "lat": 42.75235849,
+    "lng": 140.9036279,
+    "surfsnow_url": "https://surfsnow.jp/guide/htm/r0331s.htm",
+    "official_url": "https://rusutsu.com/",
+    "nursery_name": "ルスツリゾート保育園",
+    "nursery_url": "https://rusutsu.com/nursery-school/",
+    "has_nursery": true,
+    "nursery_info": "■ルスツリゾート保育園（ゲレンデ直結）\n【対象年齢】1歳～未就学児\n【営業時間】8:30～18:30\n【料金】60分 2,000円（昼食代1,300円・おやつ代250円）\n来場客の一時保育としても利用可能な企業主導型保育園。ゲレンデ直結でお迎えも便利です。"
+  },
+  {
     "id": "r0274",
     "name": "星野リゾート トマム スキー場",
     "prefecture": "北海道",
@@ -48,8 +62,10 @@
     "lng": 138.6884341,
     "surfsnow_url": "https://surfsnow.jp/guide/htm/r0107s.htm",
     "has_nursery": true,
-    "nursery_info": "託児所・キッズルーム預かり対応施設あり（SURF&SNOW施設案内より）",
-    "official_url": ""
+    "nursery_info": "■ふじてんキッズルーム（センターハウス内）\n【対象年齢】生後2ヶ月～小学生（乳幼児から対応！）\n【営業時間】9:00～12:00 / 13:00～16:00\n【料金】60分 1,700円〜 / 半日（180分）4,300円〜（Web予約で割引あり）\n生後2ヶ月から預けられる希少な託児所。1時間単位で使い勝手抜群です。",
+    "official_url": "",
+    "nursery_name": "ふじてんキッズルーム",
+    "nursery_url": "https://www.fujiten.net/slopeguide/facility/"
   },
   {
     "id": "r0138",
@@ -100,6 +116,20 @@
     "official_url": ""
   },
   {
+    "id": "r0788",
+    "name": "石打丸山スキー場",
+    "prefecture": "新潟県",
+    "address": "新潟県南魚沼市石打1655",
+    "lat": 36.9765447,
+    "lng": 138.7943865,
+    "surfsnow_url": "https://surfsnow.jp/guide/htm/r0788s.htm",
+    "official_url": "https://ishiuchi.or.jp/",
+    "nursery_name": "スキッズ・キャンプ「ゆきあそびプラン」",
+    "nursery_url": "https://ishiuchi.or.jp/winter/skids-camp/",
+    "has_nursery": true,
+    "nursery_info": "■スキッズ・キャンプ「ゆきあそびプラン」（託児的プログラム）\n【対象年齢】3歳～9歳\n【営業時間】10:00～12:00 / 13:30～15:30（1日ランチ付き 10:00～15:30）\n【料金】120分 4,000円 / 240分 8,000円 / 1日ランチ付 10,500円\n専任スタッフと一緒に雪遊びやそり遊びを楽しめる託児的預かりプランです。"
+  },
+  {
     "id": "r0020",
     "name": "舞子スノーリゾート",
     "prefecture": "新潟県",
@@ -108,8 +138,38 @@
     "lng": 138.826311,
     "surfsnow_url": "https://surfsnow.jp/guide/htm/r0020s.htm",
     "has_nursery": true,
-    "nursery_info": "eight  173    />\n赤ちゃん歓迎\n■キッズルーム(託児室)\n【営業時間】\n土日祝8：00～16：00\n平日8：30～16：00（12：00～13：00除く）\n【料金】1時間単位　1,500円　※2才～6才\n予約優先　TEL025-783-4100\n<a href  https://surfsnow.jp/sear\nしたコースは、ビギナーからエキスパートまで楽しめる全26コース。最長滑走距離はなんと6,000mもあるビッグスケール！\nレンタル・レストラン・温泉・託児室・休憩所など、必要な施設が揃った「日帰りスキーセンター」をベースに1日中思いっきり楽しめる♪\nもっとゆっくりリゾートを満喫したい方には、ゲレンデダイレクトの「舞子高原ホテル」がオススメ！天然温泉とシェフ自慢の豪華バイキングでアフタースキーもエンジョイ！\nファミリーにはスマイルキッズパークや、2つのお預かり型キッズ専用スクールが人気！\n<th",
-    "official_url": ""
+    "nursery_info": "■キッズルーム（託児室）日帰りスキーセンター2F\n【対象年齢】2歳～6歳\n【営業時間】土日祝 8:00～16:00 / 平日 8:30～12:00, 13:00～16:00\n【料金】1時間 1,500円（予約優先）\nおもちゃやビデオ、おやつタイムもある快適な託児室です。",
+    "official_url": "",
+    "nursery_name": "キッズルーム（託児室）",
+    "nursery_url": "https://www.maiko-resort.com/winter/family.html"
+  },
+  {
+    "id": "r0019",
+    "name": "JAM福井勝山マウンテンリゾート",
+    "prefecture": "福井県",
+    "address": "福井県勝山市170-70",
+    "lat": 36.07276649,
+    "lng": 136.555802,
+    "surfsnow_url": "https://surfsnow.jp/guide/htm/r0019s.htm",
+    "official_url": "https://jamresort.jp/",
+    "nursery_name": "JAM PRO SKI SCHOOL「キッズスノークラス」",
+    "nursery_url": "https://jamresort.jp/activity-white/school/#kids-snow-class",
+    "has_nursery": true,
+    "nursery_info": "■JAM PRO SKI SCHOOL「キッズスノークラス」（託児的プログラム）\n【対象年齢】3歳～未就学児\n【営業時間】9:00～10:30 / 13:30～15:00\n【料金】90分 5,000円\n西日本最大級のキッズパークで楽しく遊べる託児的雪遊びクラスです。"
+  },
+  {
+    "id": "r1025",
+    "name": "グランデコスノーリゾート",
+    "prefecture": "福島県",
+    "address": "福島県耶麻郡北塩原村大字桧原字荒砂沢山1082",
+    "lat": 37.69366826,
+    "lng": 140.1326848,
+    "surfsnow_url": "https://surfsnow.jp/guide/htm/r1025s.htm",
+    "official_url": "https://grandecoresort.co.jp/",
+    "nursery_name": "グランデコ託児所",
+    "nursery_url": "https://grandecoresort.co.jp/snow/hall_map/#modaal-nursery",
+    "has_nursery": true,
+    "nursery_info": "■グランデコ託児所（マウンテンセンター内）\n【対象年齢】2歳～6歳（完全予約制・定員最大5名）\n【営業時間】10:30～12:00 / 14:00～15:30\n【料金】90分 8,000円\n少人数定員制で手厚く安心。パパ・ママも安心して極上パウダーを満喫できます。"
   },
   {
     "id": "r0717",
@@ -156,8 +216,10 @@
     "lng": 138.587596,
     "surfsnow_url": "https://surfsnow.jp/guide/htm/r0038s.htm",
     "has_nursery": true,
-    "nursery_info": "託児所・キッズルーム預かり対応施設あり（SURF&SNOW施設案内より）",
-    "official_url": ""
+    "nursery_info": "■ゆきこんこはうす（天狗山チケットセンター2F）\n【対象年齢】2歳～未就学児\n【営業時間】10:00～12:00 / 13:00～15:00（土日祝・年末年始）\n【料金】60分 3,000円（ネットオンライン予約可）\n専属保育士がお子様をお預かり！利用特典としてキッズパーク入場無料サービスあり。",
+    "official_url": "",
+    "nursery_name": "ゆきこんこはうす",
+    "nursery_url": "https://www.932-onsen.com/green/shisetsu/"
   },
   {
     "id": "r0166",
@@ -168,8 +230,24 @@
     "lng": 138.6267844,
     "surfsnow_url": "https://surfsnow.jp/guide/htm/r0166s.htm",
     "has_nursery": true,
-    "nursery_info": "クの赤ちゃん歓迎イメージ   />\n赤ちゃん歓迎\n託児所\n対象：2歳～5歳\n営業時間：9:30～11:30　13:30～15:30\n利用料金：3,500円(60分)\n※要予約　予約先：軽井沢スキースクール\n<a href  https://surfsnow.jp/search/list/spl_area01.php?ken",
-    "official_url": ""
+    "nursery_info": "■軽井沢スキー＆スノーボードスクール託児施設\n【対象年齢】2歳～5歳\n【営業時間】9:30～11:30 / 13:00～15:00\n【料金】60分 3,500円（要予約）\n暖房完備の清潔な専用ルームで専任スタッフがしっかりサポートします。",
+    "official_url": "",
+    "nursery_name": "軽井沢スキースクール託児施設",
+    "nursery_url": "https://karuizawa-snowpark.com/facility/#sec5"
+  },
+  {
+    "id": "r0144",
+    "name": "つがいけマウンテンリゾート",
+    "prefecture": "長野県",
+    "address": "長野県北安曇郡小谷村栂池",
+    "lat": 36.75078034,
+    "lng": 137.8646388,
+    "surfsnow_url": "https://surfsnow.jp/guide/htm/r0144s.htm",
+    "official_url": "https://www.tsugaike.gr.jp/",
+    "nursery_name": "かねなるキッズセンター",
+    "nursery_url": "https://www.tsugaike.gr.jp/snow/facility",
+    "has_nursery": true,
+    "nursery_info": "■かねなるキッズセンター（鐘の鳴る丘ゲレンデ隣接）\n【対象年齢】1歳半～未就学児\n【営業時間】9:00～12:00 / 13:00～16:00（水曜・祝日定休）\n【料金】半日 7,000円 / 1日 12,000円\n清潔な広々空間！預けると子供と付き添い保護者1名分のキッズパーク入場料が無料に！"
   },
   {
     "id": "r0041",
@@ -180,8 +258,24 @@
     "lng": 137.8364821,
     "surfsnow_url": "https://surfsnow.jp/guide/htm/r0041s.htm",
     "has_nursery": true,
-    "nursery_info": "230     />\n赤ちゃん歓迎\n託児所キッズルーム《いいもり託児所》IIMORIベースセンター2F《エスカル託児所》エスカルプラザ3F\n予約制、半日6,000円・1日12,000円。午前9：00～12：00　午後13：00～16：00",
-    "official_url": ""
+    "nursery_info": "■いいもり託児所（いいもりベースセンター内） / エスカル託児所（エスカルプラザ3F）\n【対象年齢】1歳～未就学児\n【営業時間】9:00～12:00 / 13:00～16:00\n【料金】半日 6,000円 / 1日 12,000円（要予約）\n1日利用でお預かりの場合、レストランランチ席キープサービスあり！",
+    "official_url": "",
+    "nursery_name": "いいもり託児所 / エスカル託児所",
+    "nursery_url": "https://www.hakubagoryu.jp/facilities/kids/daycare-centre/"
+  },
+  {
+    "id": "r0016",
+    "name": "タングラムスキーサーカス",
+    "prefecture": "長野県",
+    "address": "長野県上水内郡信濃町古海",
+    "lat": 36.85252692,
+    "lng": 138.263259,
+    "surfsnow_url": "https://surfsnow.jp/guide/htm/r0016s.htm",
+    "official_url": "https://www.tangram.jp/ski/",
+    "nursery_name": "ホテルタングラム託児室",
+    "nursery_url": "https://www.tangram.jp/ski/school/nursery.php",
+    "has_nursery": true,
+    "nursery_info": "■ホテルタングラム託児室（ホテルタングラム内）\n【対象年齢】生後3ヶ月～未就学児\n【営業時間】9:15～12:00 / 13:15～16:00\n【料金】［3ヶ月～1歳］半日 5,000円 / 1日 9,000円　［2歳～］半日 4,500円 / 1日 8,000円\n併設ホテル内にある清潔・快適な託児室。1対1のシッタープランも用意されています。"
   },
   {
     "id": "r0077",
@@ -194,6 +288,20 @@
     "has_nursery": true,
     "nursery_info": "ハウスイメージ  />\nレストラン、インフォメーション、券売所、託児所、管理事務所\n<img src  /real_img/r0077/fl005_1_r0077.jpg    alt  ブランシュたかやまスキーリゾートの更衣室・ロッカーイメージ   class",
     "official_url": ""
+  },
+  {
+    "id": "r0105",
+    "name": "佐久スキーガーデン「パラダ」",
+    "prefecture": "長野県",
+    "address": "長野県佐久市上平尾2066-1",
+    "lat": 36.27880125,
+    "lng": 138.5120357,
+    "surfsnow_url": "https://surfsnow.jp/guide/htm/r0105s.htm",
+    "official_url": "https://www.saku-parada.jp/",
+    "nursery_name": "PARADA託児所",
+    "nursery_url": "https://www.saku-parada.jp/ski/index.php#kids",
+    "has_nursery": true,
+    "nursery_info": "■PARADA託児所（北パラダ内）\n【対象年齢】2歳～6歳（定員最大10名）\n【営業時間】9:00～12:00 / 13:00～16:00（土日祝・年末年始）\n【料金】半日 4,500円 / 1日 8,000円（15分延長 1,000円）\n高速道路直結のアクセス抜群なパラダ。最大10名の安心預かりです。"
   },
   {
     "id": "r0034",
@@ -228,7 +336,9 @@
     "lng": 138.4520296,
     "surfsnow_url": "https://surfsnow.jp/guide/htm/r0028s.htm",
     "has_nursery": true,
-    "nursery_info": "託児所・キッズルーム預かり対応施設あり（SURF&SNOW施設案内より）",
-    "official_url": ""
+    "nursery_info": "■託児所 ゆ～みん（日影インフォメーション2F）\n【対象年齢】1歳～6歳（未就学児）\n【営業時間】8:30～12:00 / 13:00～16:15\n【料金】60分 2,000円 / 半日 4,000円 / 1日 7,000円\n保育士資格を持つスタッフが常駐！定員上限あり・事前予約制で安心です。",
+    "official_url": "",
+    "nursery_name": "託児所 ゆ～みん",
+    "nursery_url": "https://nozawaski.com/winter/facilities/takuji/"
   }
 ]
