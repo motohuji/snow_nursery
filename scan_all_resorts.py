@@ -213,16 +213,49 @@ def main():
             except Exception:
                 pass
                 
-    elapsed = time.time() - start_time
-    print(f"\nスキャン完了！ 所要時間: {elapsed:.1f}秒")
-    print(f"託児所のあるスキー場: 計 {len(results)} 箇所")
-    
-    results.sort(key=lambda x: (x.get("prefecture") or "", x.get("name") or ""))
-    
+    # 提携・周辺託児所や手動追加のカスタムリゾートをマージ
+    custom_resorts = {
+        "r0030": {
+            "id": "r0030",
+            "name": "キロロスノーワールド",
+            "prefecture": "北海道",
+            "address": "北海道余市郡赤井川村字常盤650番地",
+            "lat": 43.06800867,
+            "lng": 140.9895272,
+            "surfsnow_url": "https://surfsnow.jp/guide/htm/r0030s.htm",
+            "official_url": "https://www.kiroro.co.jp/",
+            "nursery_name": "キッズルーム ゆきのぽっけ",
+            "nursery_url": "https://yukinopokke.com/",
+            "has_nursery": True,
+            "nursery_info": "■キッズルーム ゆきのぽっけ（キロロリゾートから車で約5分）\n【プラン】全日プラン（おいしいランチ・おやつ付）、午前プラン、午後プラン、短時間預かり対応\n【料金】全日 11,400円〜\n【対象】乳幼児〜未就学児対応\n「久しぶりに思い切り滑りたい！」お父さん・お母さんをサポートする赤井川村の託児所です。"
+        },
+        "r0945": {
+            "id": "r0945",
+            "name": "ニセコHANAZONOリゾート",
+            "prefecture": "北海道",
+            "address": "北海道虻田郡倶知安町岩尾別328-36 HANAZONO 308",
+            "lat": 42.8932231,
+            "lng": 140.7023837,
+            "surfsnow_url": "https://surfsnow.jp/guide/htm/r0945s.htm",
+            "official_url": "https://hanazononiseko.com/ja",
+            "nursery_name": "ニセコキッズクラブ (Hanazonoデイケア)",
+            "nursery_url": "https://www.nisekokidsclub.com/ja/niseko-daycare/",
+            "has_nursery": True,
+            "nursery_info": "■ニセコキッズクラブ（Hanazonoデイケア）\nニセコ花園308にあるインターナショナル託児所・デイケア。\n【営業時間】9:00〜16:30（要事前予約）\n【対象年齢】1歳〜4歳（英語・日本語対応、ランチ・おやつ付き）\nゲレンデ直結のHANAZONO 308施設内でお子様を預けてスキーや観光を楽しめます。"
+        }
+    }
+
+    resort_dict = {r['id']: r for r in results}
+    for cid, cdata in custom_resorts.items():
+        resort_dict[cid] = cdata
+
+    final_results = list(resort_dict.values())
+    final_results.sort(key=lambda x: (x.get("prefecture") or "", x.get("name") or ""))
+
     output_path = "ski_nurseries.json"
     with open(output_path, "w", encoding="utf-8") as f:
-        json.dump(results, f, ensure_ascii=False, indent=2)
-    print(f"データを {output_path} に保存しました。")
+        json.dump(final_results, f, ensure_ascii=False, indent=2)
+    print(f"データを {output_path} に保存しました（全 {len(final_results)} 箇所）。")
 
 if __name__ == "__main__":
     main()

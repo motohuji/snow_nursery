@@ -12,16 +12,15 @@ document.addEventListener('DOMContentLoaded', async () => {
   let filteredResorts = [];
   const markersMap = new Map(); // id -> leaflet marker
 
-  // Initialize Leaflet Map
-  // Default centered roughly on central Honshu
+  // Initialize Leaflet Map (centered on Central Japan)
   const map = L.map(mapElement, {
     zoomControl: false
-  }).setView([36.8, 138.5], 7);
+  }).setView([37.5, 138.8], 6.5);
 
   // Custom Zoom Control (bottom-right)
   L.control.zoom({ position: 'bottomright' }).addTo(map);
 
-  // OpenStreetMap Tile Layer (Free, no API key required)
+  // OpenStreetMap Tile Layer
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 19,
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
@@ -34,27 +33,27 @@ document.addEventListener('DOMContentLoaded', async () => {
   });
   map.addLayer(markerClusterGroup);
 
-  // Custom Marker Icon (Baby/Snowflake theme)
+  // Custom Marker Icon
   const customMarkerIcon = L.divIcon({
     className: 'custom-map-pin',
     html: `<div style="
-      background-color: #0284c7;
+      background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
       color: white;
-      width: 34px;
-      height: 34px;
+      width: 36px;
+      height: 36px;
       border-radius: 50% 50% 50% 0;
       transform: rotate(-45deg);
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
       border: 2px solid #ffffff;
     ">
-      <i class="fa-solid fa-child" style="transform: rotate(45deg); font-size: 16px;"></i>
+      <i class="fa-solid fa-child" style="transform: rotate(45deg); font-size: 17px;"></i>
     </div>`,
-    iconSize: [34, 34],
-    iconAnchor: [17, 34],
-    popupAnchor: [0, -34]
+    iconSize: [36, 36],
+    iconAnchor: [18, 36],
+    popupAnchor: [0, -36]
   });
 
   // Load Data
@@ -86,12 +85,17 @@ document.addEventListener('DOMContentLoaded', async () => {
 
       const marker = L.marker([resort.lat, resort.lng], { icon: customMarkerIcon });
 
+      // Determine primary action button (Nursery direct URL or Surf&Snow)
+      const primaryUrl = resort.nursery_url || resort.official_url || resort.surfsnow_url;
+      const primaryLabel = resort.nursery_url ? '託児所 公式サイトを開く' : (resort.official_url ? 'スキー場公式サイト' : 'SURF&SNOWで詳細');
+
       // Create popup content
       const popupHtml = `
         <div class="popup-card">
           <div class="popup-header">
             <span class="popup-badge">${resort.prefecture || 'スキー場'}</span>
             <h3 class="popup-title">${resort.name}</h3>
+            ${resort.nursery_name ? `<p style="font-size:0.85rem; font-weight:700; color:#0284c7; margin-top:2px;"><i class="fa-solid fa-house-chimney-window"></i> ${resort.nursery_name}</p>` : ''}
             <p class="popup-address"><i class="fa-solid fa-location-dot"></i> ${resort.address || ''}</p>
           </div>
           <div class="popup-nursery">
@@ -99,10 +103,17 @@ document.addEventListener('DOMContentLoaded', async () => {
             ${resort.nursery_info || '託児サービスあり（要事前確認）'}
           </div>
           <div class="popup-actions">
-            <a href="${resort.surfsnow_url}" target="_blank" rel="noopener noreferrer" class="btn-popup btn-primary">
-              <i class="fa-solid fa-arrow-up-right-from-square"></i> SURF&SNOW で詳細を見る
-            </a>
-            ${resort.official_url ? `
+            ${resort.nursery_url ? `
+              <a href="${resort.nursery_url}" target="_blank" rel="noopener noreferrer" class="btn-popup btn-accent">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> 託児所公式ページを開く
+              </a>
+            ` : ''}
+            ${resort.surfsnow_url ? `
+              <a href="${resort.surfsnow_url}" target="_blank" rel="noopener noreferrer" class="btn-popup btn-primary">
+                <i class="fa-solid fa-snowflake"></i> SURF&SNOW で詳細を見る
+              </a>
+            ` : ''}
+            ${resort.official_url && resort.official_url !== resort.nursery_url ? `
               <a href="${resort.official_url}" target="_blank" rel="noopener noreferrer" class="btn-popup btn-secondary">
                 <i class="fa-solid fa-globe"></i> スキー場公式サイト
               </a>
@@ -115,7 +126,6 @@ document.addEventListener('DOMContentLoaded', async () => {
       markerClusterGroup.addLayer(marker);
       markersMap.set(resort.id, marker);
 
-      // Marker click also highlights in list
       marker.on('click', () => {
         highlightListItem(resort.id);
       });
@@ -144,6 +154,7 @@ document.addEventListener('DOMContentLoaded', async () => {
           <h4 class="card-title">${resort.name}</h4>
           <span class="pref-badge">${resort.prefecture}</span>
         </div>
+        ${resort.nursery_name ? `<p style="font-size:0.8rem; font-weight:700; color:#0284c7; margin-bottom:4px;"><i class="fa-solid fa-house-chimney-window"></i> ${resort.nursery_name}</p>` : ''}
         <p class="card-address"><i class="fa-solid fa-location-dot"></i> ${resort.address || '住所情報'}</p>
         <p class="card-nursery-info"><i class="fa-solid fa-baby"></i> ${resort.nursery_info.replace(/\\n/g, ' ')}</p>
       `;
@@ -171,7 +182,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     highlightListItem(resort.id);
 
     if (resort.lat && resort.lng) {
-      map.flyTo([resort.lat, resort.lng], 12, {
+      map.flyTo([resort.lat, resort.lng], 13, {
         duration: 1.2
       });
 
@@ -194,6 +205,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     filteredResorts = allResorts.filter(r => {
       const matchSearch = !searchText || 
         r.name.toLowerCase().includes(searchText) || 
+        (r.nursery_name && r.nursery_name.toLowerCase().includes(searchText)) ||
         r.address.toLowerCase().includes(searchText) ||
         r.nursery_info.toLowerCase().includes(searchText);
 
@@ -212,7 +224,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   // Reset View Button
   resetViewBtn.addEventListener('click', () => {
-    map.flyTo([36.8, 138.5], 7, { duration: 1.0 });
+    map.flyTo([37.5, 138.8], 6.5, { duration: 1.0 });
   });
 
   // Initial Render

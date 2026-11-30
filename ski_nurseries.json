@@ -1,5 +1,33 @@
 [
   {
+    "id": "r0030",
+    "name": "キロロスノーワールド",
+    "prefecture": "北海道",
+    "address": "北海道余市郡赤井川村字常盤650番地",
+    "lat": 43.06800867,
+    "lng": 140.9895272,
+    "surfsnow_url": "https://surfsnow.jp/guide/htm/r0030s.htm",
+    "official_url": "https://www.kiroro.co.jp/",
+    "nursery_name": "キッズルーム ゆきのぽっけ",
+    "nursery_url": "https://yukinopokke.com/",
+    "has_nursery": true,
+    "nursery_info": "■キッズルーム ゆきのぽっけ（キロロリゾートから車で約5分）\n【プラン】全日プラン（おいしいランチ・おやつ付）、午前プラン、午後プラン、短時間預かり対応\n【料金】全日 11,400円〜\n【対象】乳幼児〜未就学児対応\n「久しぶりに思い切り滑りたい！」お父さん・お母さんをサポートする赤井川村の託児所です。"
+  },
+  {
+    "id": "r0945",
+    "name": "ニセコHANAZONOリゾート",
+    "prefecture": "北海道",
+    "address": "北海道虻田郡倶知安町岩尾別328-36 HANAZONO 308",
+    "lat": 42.8932231,
+    "lng": 140.7023837,
+    "surfsnow_url": "https://surfsnow.jp/guide/htm/r0945s.htm",
+    "official_url": "https://hanazononiseko.com/ja",
+    "nursery_name": "ニセコキッズクラブ (Hanazonoデイケア)",
+    "nursery_url": "https://www.nisekokidsclub.com/ja/niseko-daycare/",
+    "has_nursery": true,
+    "nursery_info": "■ニセコキッズクラブ（Hanazonoデイケア）\nニセコ花園308にあるインターナショナル託児所・デイケア。\n【営業時間】9:00〜16:30（要事前予約）\n【対象年齢】1歳〜4歳（英語・日本語対応、ランチ・おやつ付き）\nゲレンデ直結のHANAZONO 308施設内でお子様を預けてスキーや観光を楽しめます。"
+  },
+  {
     "id": "r0274",
     "name": "星野リゾート トマム スキー場",
     "prefecture": "北海道",

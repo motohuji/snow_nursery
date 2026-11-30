@@ -344,6 +344,17 @@ body {
   transition: all 0.2s;
 }
 
+.btn-accent {
+  background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+  color: #ffffff;
+  box-shadow: 0 2px 4px rgba(234, 88, 12, 0.25);
+}
+
+.btn-accent:hover {
+  background: linear-gradient(135deg, #ea580c 0%, #c2410c 100%);
+  transform: translateY(-1px);
+}
+
 .btn-primary {
   background-color: var(--primary-color);
   color: #ffffff;
