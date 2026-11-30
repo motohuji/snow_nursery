@@ -1,0 +1,9 @@
+*.m4a
+*.mp3
+*.wav
+通話記録*
+test_*.py
+inspect_*.py
+check_*.py
+debug_*.py
+find_*.py
